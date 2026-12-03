@@ -10,7 +10,7 @@ Barquitos Boom Boom es un juego de estrategia naval por turnos (¡sí, el clási
 
 ¡No necesitas instalar nada para empezar a hundir barcos! Puedes jugar a Barquitos Boom Boom directamente desde tu navegador a través de GitHub Pages:
 
-👉 https://loepoldoo.github.io/Barquitos-Boom-Boom-Deluxe/ 👈
+👉 https://loepoldoo.github.io/BarquitosBoomBoom-Deluxe/ 👈
 
 📸 Vista Previa y Concepto
 En Barquitos Boom Boom, colocas tu flota en un tablero de 10×10 y cada barco lleva a bordo a un gato con un oficio y una habilidad única. Dispara, usa sonar, repara con trampas, esquiva, sabotea y hunde todos los barcos enemigos antes de que ellos hundan los tuyos. Juega contra la computadora, pasa el dispositivo con un amigo o... ¡desafía a alguien en línea desde otro celular!
