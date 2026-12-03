@@ -73,19 +73,6 @@ Descarga el archivo index.html.
 Ábrelo en cualquier navegador moderno (Chrome, Firefox, Edge, Safari).
 ¡Empieza a jugar directamente! (El modo en línea necesita conexión a internet y que el juego esté alojado en una dirección web, como GitHub Pages.)
 
-Publicarlo en tu propio GitHub Pages
-Clona este repositorio o descarga los archivos:
-git clone https://github.com/loepoldoo/Barquitos-Boom-Boom.git
-cd Barquitos-Boom-Boom
-Sube tus cambios a GitHub.
-En el repositorio ve a Settings → Pages y selecciona la rama main (carpeta root).
-En unos minutos tu juego estará disponible en https://tu-usuario.github.io/Barquitos-Boom-Boom/
-
-📂 Estructura del Proyecto
-Barquitos-Boom-Boom/
-├── index.html    # Juego completo para navegador (Canvas + JS + Audio Synthesizer + Multijugador PeerJS)
-└── README.md     # Documentación oficial
-
 🤖 Créditos y Co-Creación
 Concepto y Diseño Original: Creado por amantes de los gatos y de la estrategia naval (Leonardo Peltz Macias).
 Desarrollo y Asistencia de IA: Co-diseñado con la Mano de Claude, optimizando la arquitectura del juego por turnos, la IA de la computadora, las habilidades y pasivas de cada barco, el audio en tiempo real con la Web Audio API y el modo multijugador en línea.
